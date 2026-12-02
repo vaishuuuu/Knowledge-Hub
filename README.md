@@ -29,8 +29,7 @@ A full-stack knowledge-management app where signed-in users write, search, tag a
 | PUT | /api/articles/:id | Update (author only) |
 | DELETE | /api/articles/:id | Delete (author only) |
 
-## Ideas to extend
-Pagination, article comments, role-based access, unit tests with Jest and Supertest, Docker setup.
+Output
 <img width="1280" height="760" alt="knowledge-hub-1-login" src="https://github.com/user-attachments/assets/de2762b4-bc35-4150-ad58-1b6e434b07d0" />
 <img width="1280" height="760" alt="knowledge-hub-2-articles" src="https://github.com/user-attachments/assets/a690f5ae-ec1d-497c-9e8b-cfdaa0d0c9e1" />
 <img width="1280" height="760" alt="knowledge-hub-3-search" src="https://github.com/user-attachments/assets/4ac6a582-b259-4ae0-9f96-47e67e842664" />
